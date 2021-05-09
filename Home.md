@@ -15,6 +15,7 @@ The main engine of OAuth which grant:
 * **authorization-code:**  _using_  **/oauth2/token**        **endpoint** by pass access-token to it
 
 ## Resource server:
+It host APIs, these APIs will require access-token 
 
 ## Scopes:
 It's like a permission grant to clients to allow them access certain resources and prevent them from others.
