@@ -1,8 +1,13 @@
 Welcome to the OpenID-with-iOS wiki!
 
-OAuth(Open Authorization) is protocol for token-based authorization
+* # OAuth2(Open Authorization) is protocol for token-based authorization
+* # OIDC(Open ID Connect) is protocol built on top of OAuth2
 
-# OAuth2 main components:
+***
+
+
+# OAuth2:
+### Main components:
 * Access-token
 * Authorization server
 * Resource server
