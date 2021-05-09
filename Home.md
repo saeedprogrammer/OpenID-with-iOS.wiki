@@ -48,3 +48,14 @@ So, if a client has READ scope, and it tries to call an API endpoint that requir
 1. server-to-server scenarios
 
 
+***
+
+
+# OIDC:
+* Protocol built on top of OAuth2
+* Used for authentication ,  and use OAuth2 for authorization
+ 
+### OIDC add new things:
+1. ID-token , so when app get will get (ID-token , and Access-token) when exchange authorization-code with authorization server
+2. User info endpoint "/userinfo"
+3. Standard set of scopes
