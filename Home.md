@@ -3,9 +3,18 @@ Welcome to the OpenID-with-iOS wiki!
 OAuth(Open Authorization) is protocol for token-based authorization
 
 # OAuth2 main components:
+* Access-token
+* Authorization server
+* Resource server
 * Scopes
 * Flows
 
+## Authorization server:
+The main engine of OAuth which grant:
+* **access-token:**        _using_  **/oauth2/oauthorize**   **endpoint**
+* **authorization-code:**  _using_  **/oauth2/token**        **endpoint** by pass access-token to it
+
+## Resource server:
 
 ## Scopes:
 It's like a permission grant to clients to allow them access certain resources and prevent them from others.
@@ -21,6 +30,15 @@ So, if a client has READ scope, and it tries to call an API endpoint that requir
    * The browser return authorization-code to the app (front-channel).
    * The app then will connect with auth server and exchange authorization-code with access-token (back-channel).
 2. Refresh token optionally.
-3. It's more secure ,because access-token not passed through browser , but app request it directly
+3. It's more secure ,because access-token not passed through browser , but app request it directly.
+
+* **Resource Owner Password**:
+1. It's direct authentication between app and authorization server.
+2. The app send username/password to authorization server then authorization server return access-token to the app.
+3. This flow used when app and resource Owner is a same , like Facebook app.
+4. No refresh token required.
+
+* **Client Credential**:
+1. server-to-server scenarios
 
 
